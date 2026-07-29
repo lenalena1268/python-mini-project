@@ -25,7 +25,7 @@ def play_game(num):
         check = check_guess(num,guess)
         print(check)
         if check == "Correct":
-            print("Attempt is :",attempt)
+            print(" Your no of Attempts are :",attempt)
             break
 
 play_game(num)
