@@ -1,5 +1,5 @@
 #create a small program to save and view notes using text files
-file = open("mynote.text","w")
+file = open("mynote.txt","w")
 file.write("Hwllo")
 file.close
 
